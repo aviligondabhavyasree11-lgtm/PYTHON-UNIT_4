@@ -1,0 +1,6 @@
+SANJIVANI UNIVERSITY - OOP ACADEMIC REPORT
+PRN: 2126UMLF1260 | Name: Aviligonda Bhavya Sree | Location: ANANTAPUR | Dept: AI ML
+Generated: 2026-11-28 21:07:17
+Roll No: 2126UMLF1260 | Name: Aviligonda Bhavya Sree | Dept: AI ML
+Average Marks: 95.0 | Grade: A+ | Average Attendance: 98.0%
+  - CS109 - PYTHON (4 cr): Marks=95.0/100, Attendance=98.0%
